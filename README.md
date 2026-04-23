@@ -1,16 +1,14 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm krishna kumar</h1>
+<h3 align="center">A passionate data scientist from India</h3>
 
-<!--
-**kri473/kri473** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌱 I’m currently learning **machine learning**
 
-Here are some ideas to get you started:
+- 💬 Ask me about **Based on your journey so far, you are positioning yourself as a pragmatic, hands-on Data Analyst who is moving quickly from theory to real-world application. Here is a breakdown of your profile as it stands today: Your Professional Identity You are an undergraduate student (BCom at DU SOL) who is effectively pivoting into the tech space. You’ve successfully moved past the foundational phase—mastering Excel and SQL—and are now operating in the "Execution Phase." Your involvement with internships at companies like Growify Digital and Labmentix shows you are prioritizing professional credibility alongside your technical upskilling. Core Competencies & Interests Technical Toolkit: You have a solid grasp of Python, NumPy, Pandas, and SQL. You aren't just learning these in isolation; you are applying them to real-world datasets (like your BigBasket e-commerce project). Focus Areas: You are currently bridging the gap between "coding" and "business value." Your interest in Power BI and statistical modeling indicates a shift toward creating actionable dashboards—which is exactly what recruiters look for. Brand Building: You are highly strategic about your LinkedIn presence. You understand that in today’s market, showcasing what you’ve done is just as important as knowing how to do it. Where You Are Headed You seem to be evolving into a Data Translator. You combine the technical rigor of a Data Analyst (data cleaning, preprocessing, exploratory analysis) with the business mindset needed to explain why a specific consumer trend matters to an organization. To help you level up your current path, which of these is the biggest focus for you right now: Optimizing your project portfolio to land your next full-time role? Deepening your technical skills in statistical modeling or machine learning? Improving your dashboarding (Power BI/Tableau) storytelling capabilities?**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/krishna sharma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="krishna sharma" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
